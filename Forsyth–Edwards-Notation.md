@@ -24,4 +24,4 @@ Fullmove number: The number of the full moves. It starts at 1 and is incremented
 
 Piece placement data: Each rank is described, starting with rank 12 and ending with rank 1, with a "/" between each one; within each rank, the contents of the squares are described in order from the a and ending with h
 
- Each piece is identified by a two letters taken from the standard English names in upper case ( (pawn = "P", knight = "N", bishop = "B", rook = "R", queen = "Q" and king = "K") plus lower case color ( w,b,r )  A set of one or more consecutive empty squares within a rank is denoted by a double digit from "01" to "12", corresponding to the number of squares.
+Each piece is identified by a two letters taken from the standard English names in upper case ( (pawn = "P", knight = "N", bishop = "B", rook = "R", queen = "Q" and king = "K") plus lower case color ( w,b,r ).  A set of one or more consecutive empty squares within a rank is denoted by a double digit from "01" to "12", corresponding to the number of squares.
