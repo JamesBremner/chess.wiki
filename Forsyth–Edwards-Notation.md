@@ -5,7 +5,9 @@ Complete description https://en.wikipedia.org/wiki/Forsyth%E2%80%93Edwards_Notat
 
 A FEN record contains six fields, each separated by a space. The fields are as follows:[[5]](https://en.wikipedia.org/wiki/Forsyth%E2%80%93Edwards_Notation#cite_note-5)
 
-Piece placement data: Each [rank](https://en.wikipedia.org/wiki/Glossary_of_chess#rank) is described, starting with rank 8 and ending with rank 1, with a "/" between each one; within each rank, the contents of the squares are described in order from the a-[file](https://en.wikipedia.org/wiki/Glossary_of_chess#file) to the h-file. Each piece is identified by a single letter taken from the standard English names in [algebraic notation](https://en.wikipedia.org/wiki/Algebraic_notation_(chess)) (pawn = "P", knight = "N", bishop = "B", rook = "R", queen = "Q" and king = "K"). White pieces are designated using uppercase letters ("PNBRQK"), while black pieces use lowercase letters ("pnbrqk"). A set of one or more consecutive empty squares within a rank is denoted by a digit from "1" to "8", corresponding to the number of squares.
+Piece placement data: Each [rank](https://en.wikipedia.org/wiki/Glossary_of_chess#rank) is described, starting with rank 8 and ending with rank 1, with a "/" between each one; within each rank, the contents of the squares are described in order from the a-[file](https://en.wikipedia.org/wiki/Glossary_of_chess#file) to the h-file.
+
+ Each piece is identified by a single letter taken from the standard English names in [algebraic notation](https://en.wikipedia.org/wiki/Algebraic_notation_(chess)) (pawn = "P", knight = "N", bishop = "B", rook = "R", queen = "Q" and king = "K"). White pieces are designated using uppercase letters ("PNBRQK"), while black pieces use lowercase letters ("pnbrqk"). A set of one or more consecutive empty squares within a rank is denoted by a digit from "1" to "8", corresponding to the number of squares.
 
 Active color: "w" means that White is to move; "b" means that Black is to move.
 
@@ -17,3 +19,9 @@ Active color: "w" means that White is to move; "b" means that Black is to move.
 Halfmove clock: The number of halfmoves since the last capture or pawn advance, used for the [fifty-move rule](https://en.wikipedia.org/wiki/Fifty-move_rule).[[9]](https://en.wikipedia.org/wiki/Forsyth%E2%80%93Edwards_Notation#cite_note-9)
 
 Fullmove number: The number of the full moves. It starts at 1 and is incremented after Black's move.
+
+## Chess3
+
+Piece placement data: Each rank is described, starting with rank 12 and ending with rank 1, with a "/" between each one; within each rank, the contents of the squares are described in order from the a and ending with h
+
+ Each piece is identified by a two letters taken from the standard English names in upper case ( (pawn = "P", knight = "N", bishop = "B", rook = "R", queen = "Q" and king = "K") plus lower case color ( w,b,r )  A set of one or more consecutive empty squares within a rank is denoted by a double digit from "01" to "12", corresponding to the number of squares.
